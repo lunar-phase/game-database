@@ -53,20 +53,31 @@
       "Avatar Legends"
     ],
     "hashtags": [
+      "AvatarFighters"
     ],
     "serviceInfo": {
+      "twitch": {
+        "id": "Avatar Legends: The Fighting Game"
+      },
+      "smashgg": {
+        "id": "114292"
+      }
     },
     "characters": [
       { "name": "Aang", "id": "aang" },
-      { "name": "Avatar Aang", "id": "avatar-aang" },
+      { "name": "Avatar Aang", "id": "a-aang" },
       { "name": "Azula", "id": "azula" },
+      { "name": "Bolin", "id": "bolin" },
+      { "name": "Iroh", "id": "iroh" },
       { "name": "Katara", "id": "katara" },
       { "name": "Korra", "id": "korra" },
       { "name": "Kyoshi", "id": "kyoshi" },
-      { "name": "Nightmare Korra", "id": "nightmare-korra" },
+      { "name": "Lin Beifong", "id": "lin" },
+      { "name": "Nightmare Korra", "id": "n-korra" },
       { "name": "Ozai", "id": "ozai" },
       { "name": "Sokka", "id": "sokka" },
       { "name": "Toph", "id": "toph" },
+      { "name": "Ty Lee", "id": "ty-lee" },
       { "name": "Zaheer", "id": "zaheer" },
       { "name": "Zuko", "id": "zuko" }
     ]
