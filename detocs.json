@@ -1003,6 +1003,51 @@
     }
   },
   {
+    "id": "mtfs",
+    "name": "Marvel Tōkon: Fighting Souls",
+    "shortNames": [
+      "Marvel Tōkon"
+    ],
+    "hashtags": [
+      "MARVELTokon"
+    ],
+    "additionalTags": [
+      "Tokon"
+    ],
+    "serviceInfo": {
+      "twitch": {
+        "id": "MARVEL TŌKON: Fighting Souls"
+      },
+      "smashgg": {
+        "id": "107706"
+      }
+    },
+    "characters": [
+      { "name": "Black Panther", "id": "black-panther" },
+      { "name": "Blade", "id": "blade" },
+      { "name": "Captain America", "id": "captain-america" },
+      { "name": "Carnage", "id": "carnage" },
+      { "name": "Champion", "id": "champion" },
+      { "name": "Danger", "id": "danger" },
+      { "name": "Deadpool", "id": "deadpool" },
+      { "name": "Doctor Doom", "id": "doctor-doom" },
+      { "name": "Ghost Rider", "id": "ghost-rider" },
+      { "name": "Green Goblin", "id": "green-goblin" },
+      { "name": "Hulk", "id": "hulk" },
+      { "name": "Iron Man", "id": "iron-man" },
+      { "name": "Loki", "id": "loki" },
+      { "name": "Magik", "id": "magik" },
+      { "name": "Magneto", "id": "magneto" },
+      { "name": "Ms. Marvel", "id": "ms-marvel" },
+      { "name": "Peni Parker", "id": "peni-parker" },
+      { "name": "Spider-Man", "id": "spider-man" },
+      { "name": "Star-Lord", "id": "star-lord" },
+      { "name": "Storm", "id": "storm" },
+      { "name": "Wolverine", "id": "wolverine" }
+    ],
+    "teamSize": 4
+  },
+  {
     "id": "mvc2",
     "name": "Marvel vs Capcom 2",
     "shortNames": [
