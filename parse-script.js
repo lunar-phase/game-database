@@ -13,9 +13,10 @@
       textNodes.add(node.textContent.trim());
     }
   }
-  const chars = [...textNodes].sort().map(name =>
-    `{ "id": "${name.replaceAll(/\s+/g, '-').replaceAll('.', '').toLowerCase()}", "name": "${name}" }`
-  );
+  const chars = [...textNodes].sort().map(name => {
+    const id = name.replaceAll(/\s+/g, '-').replaceAll('.', '').toLowerCase();
+    return `{ "name": "${name}", "id": "${id}" }`
+  });
   console.log(`"characters": [
       ${[...chars].join(',\n      ')}
     ]`);
